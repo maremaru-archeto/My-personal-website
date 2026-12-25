@@ -27,6 +27,7 @@ header {
     text-decoration: none;
     font-family: "Roboto Slab", serif;
     font-weight: bold;
+    margin: 5px;
 }
 
 .navigation a:hover {
@@ -55,31 +56,78 @@ header {
     gap: 35px;
 }
 
-.languages {
-    appearance: none;
-    background-color: transparent;
-    margin-right: 30px;
-    width: 40px;
-    height: 40px;
-    font-size: 30px;
-    border: 0px;
-    margin-right: 60px;
-}
-.languages:focus {
-    outline: none;
-}
-
 .home {
     display: flex;
-    min-height: 750px;
-    background-color: black;
+    min-height: clamp(400px, 55vh, 720px);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.91), rgba(0, 0, 0, 0.91)), url("photos/JavaScript_code.png");
+    background-size: cover;
+    background-repeat: no-repeat;
     align-items: center;
 }
 
 .my-picture {
-    height: 300px;
-    width: 300px;
+    height: 250px;
+    width: 250px;
     border-radius: 50%;
     border: 1px solid white;
-    margin-left: 150px;
+    margin-left: 90px;
+    padding: 10px;
+}
+
+.home-text {
+    color: white;
+    margin-left: 80px;
+    font-weight: bold;
+}
+
+.home-buttons {
+    margin-top: 20px;
+}
+
+.home-btn1 {
+    border: 0.5px solid grey;
+    border-radius: 22px;
+    padding: 11px;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.756);
+    font-size: 18px;
+    margin-left: 30px;
+}
+
+.home-btn2 {
+    border: 0.5px solid grey;
+    border-radius: 22px;
+    padding: 11px;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.756);
+    font-size: 18px;
+    margin-left: 30px;
+    background-color: white;
+}
+
+.home-btn2:hover {
+    background-color: black;
+    color: white;
+}
+
+.projects {
+    text-align: center;
+    background-color: black;
+    width: 100%;
+    height: 550px;
+    color: white;
+}
+
+.img1 img {
+    width: 150px;
+    height: 150px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.img2 img {
+    width: 150px;
+    height: 150px;
+    border: 1px solid gray;
+    border-radius: 5px;
 }
