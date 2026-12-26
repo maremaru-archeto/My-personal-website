@@ -227,3 +227,35 @@ footer h2 {
 .homep {
     margin-top: 5px;
 }
+
+.bpro {
+    text-align: center;
+    background-color: black;
+}
+
+.bpro h1 {
+    color: white;
+}
+
+.bpro p {
+    margin-top: 10px;
+    color: gray;
+}
+
+.proimg {
+    height: 150px;
+    width: 150px;
+    margin: 10px 30px 30px 30px;
+    border: 1px solid grey;
+    border-radius: 30px;
+}
+
+.project-gallery {
+    display: flex;
+    justify-content: center;
+}
+
+.projectgall1 {
+    border: 2px solid grey;
+    border-radius: 30px;
+}
