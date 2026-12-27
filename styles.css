@@ -231,6 +231,8 @@ footer h2 {
 .bpro {
     text-align: center;
     background-color: black;
+    width: 100%;
+    height: 470px;
 }
 
 .bpro h1 {
@@ -242,10 +244,14 @@ footer h2 {
     color: gray;
 }
 
+.bpro h2 {
+    color: white;
+}
+
 .proimg {
-    height: 150px;
-    width: 150px;
-    margin: 10px 30px 30px 30px;
+    height: 220px;
+    width: 220px;
+    margin: 10px 30px 0px 30px;
     border: 1px solid grey;
     border-radius: 30px;
 }
@@ -258,14 +264,241 @@ footer h2 {
 .projectgall1 {
     border: 2px solid grey;
     border-radius: 30px;
+    height: 355px;
+    width: 350px;
 }
 
 .projectgall2 {
     border: 2px solid grey;
     border-radius: 30px;
+    height: 355px;
+    width: 350px;
+    margin-right: 40px;
+    margin-left: 40px;
 }
 
 .projectgall3 {
     border: 2px solid grey;
     border-radius: 30px;
+    height: 355px;
+    width: 350px;
+}
+
+.bpp {
+    margin-bottom: 15px;
+}
+
+.bh {
+    padding-top: 10px;
+}
+
+.fpro {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: black;
+}
+
+.h1fpro {
+    width: 100%;
+    text-align: center;
+    color: white;
+    background-color: black;
+    border-top: 0.00001cm solid grey;
+    padding-top: 5px;
+}
+
+.futprojects1 {
+    margin-top: 20px;
+    width: 300px;
+    height: 150px;
+    color: white;
+}
+
+.futprojects2 {
+    margin-top: 20px;
+    width: 300px;
+    height: 150px;
+    margin-right: 40px;
+    margin-left: 40px;
+    color: white; 
+}
+
+.futprojects3 {
+    margin-top: 20px;
+    width: 300px;
+    height: 150px;
+    color: white;
+}
+
+.xp {
+    width: 100%;
+    background-color: black;
+}
+
+.xph1 {
+    color: white;
+    margin-left: 67px;
+}
+
+.exp {
+    display: flex;
+    width: 100%;
+    height: 500px;
+    justify-content: center;
+    background-color: black;
+}
+
+.sw {
+    margin-top: 10px;
+    border: 1px solid grey;
+    border-radius: 40px;
+    height: 470px;
+    width: 390px;
+    text-align: center;
+    color: white;
+}
+
+.sw h2 {
+    font-size: 26px;
+    margin-top: 20px;
+}
+
+.expcsharp {
+    border: 1px solid;
+    display: flex;
+    flex-direction: row;
+    place-items: center;
+    min-height: 57px;
+    margin: 20px;
+    border-radius: 20px;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+}
+
+.expcs-text {
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 2px;
+}
+
+.expcs-text h1 {
+    font-size: 26px;
+}
+
+.expcs-text p {
+    font-size: 14px;
+    color: grey;
+}
+
+.ecsharpimg {
+    height: 45px;
+    width: 40px;
+    margin-left: 22px;
+}
+
+.web {
+    margin-top: 10px;
+    border: 1px solid grey;
+    border-radius: 40px;
+    height: 470px;
+    width: 390px;
+    text-align: center;
+    margin-right: 40px;
+    margin-left: 40px;
+    color: white;
+}
+
+.web h2 {
+    font-size: 26px;
+    margin-top: 10px;
+}
+
+.haw {
+    margin-top: 10px;
+    border: 1px solid grey;
+    border-radius: 40px;
+    height: 470px;
+    width: 390px;
+    text-align: center;
+    color: white;
+}
+
+.haw h2 {
+    font-size: 26px;
+    margin-top: 10px;
+}
+
+.exppy {
+    height: 45px;
+    width: 45px;
+    margin-left: 22px;
+}
+
+.expgit {
+    height: 45px;
+    width: 45px;
+    margin-left: 22px;
+}
+
+.exphtml {
+    height: 45px;
+    width: 39px;
+    margin-left: 22px;
+}
+
+.expcss {
+    height: 45px;
+    width: 32px;
+    margin-left: 22px;
+}
+
+.expphp {
+    height: 24px;
+    width: 45px;
+    margin-left: 22px;
+}
+
+.expapi {
+    height: 45px;
+    width: 45px;
+    margin-left: 22px;
+}
+
+.expard {
+    width: 45px;
+    height: 45px;
+    margin-left: 22px;
+}
+
+.exptes {
+    width: 45px;
+    height: 12px;
+    margin-left: 22px;
+}
+
+.exppcb {
+    width: 45px;
+    height: 45px;
+    margin-left: 22px;
+}
+
+.expsol {
+    width: 45px;
+    height: 38px;
+    margin-left: 22px;
+}
+
+.exprpi {
+    height: 32px;
+    width: 45px;
+    margin-left: 22px;
+}
+
+.expcs2 {
+    margin-left: 40px;
 }
