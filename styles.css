@@ -114,7 +114,7 @@ header {
     text-align: center;
     background-color: black;
     width: 100%;
-    height: 770px;
+    height: 400px;
     color: white;
 }
 
@@ -256,6 +256,16 @@ footer h2 {
 }
 
 .projectgall1 {
+    border: 2px solid grey;
+    border-radius: 30px;
+}
+
+.projectgall2 {
+    border: 2px solid grey;
+    border-radius: 30px;
+}
+
+.projectgall3 {
     border: 2px solid grey;
     border-radius: 30px;
 }
