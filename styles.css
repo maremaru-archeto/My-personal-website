@@ -334,6 +334,9 @@ footer h2 {
 .xp {
     width: 100%;
     background-color: black;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    align-items: center;
 }
 
 .xph1 {
@@ -357,6 +360,23 @@ footer h2 {
     width: 390px;
     text-align: center;
     color: white;
+}
+
+.wb {
+    margin-top: 10px;
+    border: 1px solid grey;
+    border-radius: 40px;
+    height: 470px;
+    width: 390px;
+    text-align: center;
+    color: white;
+    margin-left: 40px;
+    margin-right: 40px;  
+}
+
+.wb h2 {
+    font-size: 26px;
+    margin-top: 20px;
 }
 
 .sw h2 {
@@ -499,6 +519,59 @@ footer h2 {
     margin-left: 22px;
 }
 
-.expcs2 {
+.secsys {
+    display: flex;
+    width: fit-content;
+    min-height: 67px;
+    background-color: black;
+    color: white;
+    border: 1px solid grey;
+    border-radius: 40px;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px 24px;
+    box-sizing: border-box;
+    margin-inline: auto;
+    margin-bottom: 20px;
+}
+
+.syslnx {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid white;
+    border-radius: 40px;
+    width: 147px;
+    height: 30px;
+    padding: 6px 18px;
+}
+
+.sysenv {
+    display: flex;
+    flex-direction: column;
+}
+
+.sysenv h2 {
+    font-size: 22px;
+}
+
+.sysenv p {
+    font-size: 14px;
+    color: grey;
+    margin-bottom: 12px;
+}
+
+.syslis {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+html, body {
+    background-color: black;
+}
+
+.cont {
+    color: white;
     margin-left: 40px;
 }
